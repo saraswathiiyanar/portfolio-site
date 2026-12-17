@@ -14,3 +14,9 @@ This is my personal portfolio website created using HTML, CSS, and JavaScript. T
 - JavaScript
 # Author
 Developed by Saraswathi I-SAM AI technologies Internship
+
+B.Tech Information Technology Student
+
+GitHub: https://github.com/saraswathiiyanar
+
+LinkedIn: https://www.linkedin.com/in/saraswathi-i-956843359
